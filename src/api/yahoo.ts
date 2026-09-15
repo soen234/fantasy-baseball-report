@@ -2,7 +2,26 @@ import { loadToken, isTokenExpired } from "../auth/token.js";
 import { refreshAccessToken } from "../auth/oauth.js";
 import type { YahooToken } from "../types/yahoo.js";
 
-const BASE_URL = "https://fantasysports.yahooapis.com/fantasy/v2";
+/**
+ * 인증 모드 2종
+ * - oauth  : 공식 OAuth 호스트(fantasysports.yahooapis.com). Yahoo 개발자 앱 승인이 필요하며,
+ *            2026-07-27부터 이 앱은 403(앱 미승인)으로 차단된 상태. 신규 승인은 미국·캐나다 전용.
+ * - cookie : Yahoo 팬터지 웹 프론트엔드가 쓰는 읽기 전용 호스트(pub-api-ro.fantasysports.yahoo.com).
+ *            브라우저 로그인 세션 쿠키만으로 동작하고 앱 승인 게이트가 없다.
+ *            비공식 내부 경로라 예고 없이 바뀔 수 있으므로 oauth 경로는 삭제하지 말 것.
+ *            .env 의 YAHOO_SESSION_COOKIE 가 설정돼 있으면 자동으로 이 모드를 쓴다.
+ */
+const OAUTH_BASE_URL = "https://fantasysports.yahooapis.com/fantasy/v2";
+const COOKIE_BASE_URL = "https://pub-api-ro.fantasysports.yahoo.com/fantasy/v2";
+
+type AuthMode = "oauth" | "cookie";
+
+/** 현재 인증 모드 (YAHOO_SESSION_COOKIE 유무로 결정) */
+export function getAuthMode(): AuthMode {
+  return process.env.YAHOO_SESSION_COOKIE?.trim() ? "cookie" : "oauth";
+}
+
+let modeAnnounced = false;
 
 // 동시 호출 시 갱신을 한 번만 수행하기 위한 캐시
 let refreshPromise: Promise<YahooToken> | null = null;
@@ -27,20 +46,35 @@ async function getValidToken(): Promise<YahooToken> {
   return token;
 }
 
-/** Yahoo Fantasy API 호출 (JSON 응답) */
+/** Yahoo Fantasy API 호출 (JSON 응답). 인증 모드에 따라 호스트·헤더가 달라진다. */
 export async function yahooApi(path: string): Promise<any> {
-  const token = await getValidToken();
+  const mode = getAuthMode();
+  if (!modeAnnounced) {
+    modeAnnounced = true;
+    if (mode === "cookie") console.log("🍪 Yahoo 인증 모드: cookie (pub-api-ro)");
+  }
 
-  const url = `${BASE_URL}${path}${path.includes("?") ? "&" : "?"}format=json`;
+  const base = mode === "cookie" ? COOKIE_BASE_URL : OAUTH_BASE_URL;
+  const url = `${base}${path}${path.includes("?") ? "&" : "?"}format=json`;
 
-  const res = await fetch(url, {
-    headers: {
-      Authorization: `Bearer ${token.access_token}`,
-    },
-  });
+  const headers: Record<string, string> = {};
+  if (mode === "cookie") {
+    headers.Cookie = process.env.YAHOO_SESSION_COOKIE!.trim();
+  } else {
+    const token = await getValidToken();
+    headers.Authorization = `Bearer ${token.access_token}`;
+  }
+
+  const res = await fetch(url, { headers });
 
   if (!res.ok) {
     const err = await res.text();
+    if (mode === "cookie" && res.status === 401) {
+      throw new Error(
+        `Yahoo 세션 쿠키가 만료됐거나 유효하지 않습니다 (401). ` +
+          `브라우저에서 Yahoo에 다시 로그인한 뒤 .env 의 YAHOO_SESSION_COOKIE 를 갱신하세요.\n${err}`,
+      );
+    }
     throw new Error(`Yahoo API 에러 (${res.status}): ${err}`);
   }
 
