@@ -2132,121 +2132,871 @@
           "key": "469.l.18247.t.4",
           "name": "Strait of UTU",
           "rank": 1,
-          "wins": 233,
-          "losses": 132,
-          "ties": 85,
-          "pct": "0.612",
-          "rotoPoints": 162.5
+          "wins": 246,
+          "losses": 141,
+          "ties": 63,
+          "pct": "0.617",
+          "rotoPoints": 176
         },
         {
           "key": "469.l.18247.t.7",
           "name": "커 상 혁",
           "rank": 2,
-          "wins": 216,
-          "losses": 151,
-          "ties": 83,
-          "pct": "0.572",
-          "rotoPoints": 162.5
+          "wins": 227,
+          "losses": 161,
+          "ties": 62,
+          "pct": "0.573",
+          "rotoPoints": 170.5
         },
         {
           "key": "469.l.18247.t.8",
-          "name": "응노",
+          "name": "저지 올 때까지 숨 참음",
           "rank": 3,
-          "wins": 208,
-          "losses": 168,
-          "ties": 74,
-          "pct": "0.544",
-          "rotoPoints": 162.5
+          "wins": 222,
+          "losses": 177,
+          "ties": 51,
+          "pct": "0.550",
+          "rotoPoints": 160
         },
         {
           "key": "469.l.18247.t.3",
           "name": "TRUCK",
           "rank": 4,
-          "wins": 200,
-          "losses": 172,
-          "ties": 78,
-          "pct": "0.531",
-          "rotoPoints": 162.5
+          "wins": 214,
+          "losses": 179,
+          "ties": 57,
+          "pct": "0.539",
+          "rotoPoints": 188.5
         },
         {
           "key": "469.l.18247.t.10",
           "name": "🏆 ProfeSuh",
           "rank": 5,
-          "wins": 195,
-          "losses": 176,
-          "ties": 79,
-          "pct": "0.521",
-          "rotoPoints": 162.5
+          "wins": 204,
+          "losses": 189,
+          "ties": 57,
+          "pct": "0.517",
+          "rotoPoints": 149
         },
         {
           "key": "469.l.18247.t.12",
           "name": "💥 JongHun's Busters",
           "rank": 6,
-          "wins": 183,
-          "losses": 191,
-          "ties": 76,
-          "pct": "0.491",
-          "rotoPoints": 162.5
+          "wins": 193,
+          "losses": 202,
+          "ties": 55,
+          "pct": "0.490",
+          "rotoPoints": 167
         },
         {
           "key": "469.l.18247.t.9",
           "name": "JJ yoogwanholt",
           "rank": 7,
-          "wins": 177,
-          "losses": 195,
-          "ties": 78,
-          "pct": "0.480",
-          "rotoPoints": 162.5
+          "wins": 184,
+          "losses": 209,
+          "ties": 57,
+          "pct": "0.472",
+          "rotoPoints": 147
         },
         {
           "key": "469.l.18247.t.1",
           "name": "2026 MVP Bobby Witt",
           "rank": 8,
-          "wins": 180,
-          "losses": 204,
-          "ties": 66,
-          "pct": "0.473",
-          "rotoPoints": 162.5
-        },
-        {
-          "key": "469.l.18247.t.5",
-          "name": "✌️ Yeonwoo's Double Play",
-          "rank": 9,
-          "wins": 171,
-          "losses": 205,
-          "ties": 74,
-          "pct": "0.462",
-          "rotoPoints": 162.5
+          "wins": 189,
+          "losses": 218,
+          "ties": 43,
+          "pct": "0.468",
+          "rotoPoints": 128
         },
         {
           "key": "469.l.18247.t.11",
           "name": "💥 JeongWoo's Shockers",
+          "rank": 9,
+          "wins": 181,
+          "losses": 212,
+          "ties": 57,
+          "pct": "0.466",
+          "rotoPoints": 142.5
+        },
+        {
+          "key": "469.l.18247.t.5",
+          "name": "✌️ Yeonwoo's Double Play",
           "rank": 10,
-          "wins": 168,
-          "losses": 203,
-          "ties": 79,
-          "pct": "0.461",
-          "rotoPoints": 162.5
+          "wins": 178,
+          "losses": 219,
+          "ties": 53,
+          "pct": "0.454",
+          "rotoPoints": 164
         },
         {
           "key": "469.l.18247.t.6",
-          "name": "블게쥬 열차 출발!",
+          "name": "빠이주 딱대!",
           "rank": 11,
-          "wins": 161,
-          "losses": 214,
-          "ties": 75,
-          "pct": "0.441",
-          "rotoPoints": 162.5
+          "wins": 175,
+          "losses": 221,
+          "ties": 54,
+          "pct": "0.449",
+          "rotoPoints": 200.5
         },
         {
           "key": "469.l.18247.t.2",
           "name": "XAGIX",
           "rank": 12,
-          "wins": 147,
-          "losses": 228,
+          "wins": 156,
+          "losses": 241,
+          "ties": 53,
+          "pct": "0.406",
+          "rotoPoints": 157
+        }
+      ]
+    },
+    {
+      "week": 19,
+      "teams": [
+        {
+          "key": "469.l.18247.t.4",
+          "name": "Strait of UTU",
+          "rank": 1,
+          "wins": 266,
+          "losses": 143,
+          "ties": 66,
+          "pct": "0.629",
+          "rotoPoints": 190
+        },
+        {
+          "key": "469.l.18247.t.7",
+          "name": "커 상 혁",
+          "rank": 2,
+          "wins": 240,
+          "losses": 170,
+          "ties": 65,
+          "pct": "0.574",
+          "rotoPoints": 161.5
+        },
+        {
+          "key": "469.l.18247.t.8",
+          "name": "저지 올 때까지 숨 참음",
+          "rank": 3,
+          "wins": 231,
+          "losses": 190,
+          "ties": 54,
+          "pct": "0.543",
+          "rotoPoints": 141.5
+        },
+        {
+          "key": "469.l.18247.t.3",
+          "name": "TRUCK",
+          "rank": 4,
+          "wins": 221,
+          "losses": 193,
+          "ties": 61,
+          "pct": "0.529",
+          "rotoPoints": 188
+        },
+        {
+          "key": "469.l.18247.t.10",
+          "name": "🏆 ProfeSuh",
+          "rank": 5,
+          "wins": 217,
+          "losses": 198,
+          "ties": 60,
+          "pct": "0.520",
+          "rotoPoints": 159.5
+        },
+        {
+          "key": "469.l.18247.t.12",
+          "name": "💥 JongHun's Busters",
+          "rank": 6,
+          "wins": 202,
+          "losses": 217,
+          "ties": 56,
+          "pct": "0.484",
+          "rotoPoints": 172.5
+        },
+        {
+          "key": "469.l.18247.t.11",
+          "name": "💥 JeongWoo's Shockers",
+          "rank": 7,
+          "wins": 198,
+          "losses": 218,
+          "ties": 59,
+          "pct": "0.479",
+          "rotoPoints": 157.5
+        },
+        {
+          "key": "469.l.18247.t.9",
+          "name": "JJ yoogwanholt",
+          "rank": 8,
+          "wins": 193,
+          "losses": 222,
+          "ties": 60,
+          "pct": "0.469",
+          "rotoPoints": 163
+        },
+        {
+          "key": "469.l.18247.t.5",
+          "name": "✌️ Yeonwoo's Double Play",
+          "rank": 9,
+          "wins": 192,
+          "losses": 226,
+          "ties": 57,
+          "pct": "0.464",
+          "rotoPoints": 219.5
+        },
+        {
+          "key": "469.l.18247.t.1",
+          "name": "2026 MVP Bobby Witt",
+          "rank": 10,
+          "wins": 191,
+          "losses": 238,
+          "ties": 46,
+          "pct": "0.451",
+          "rotoPoints": 78.5
+        },
+        {
+          "key": "469.l.18247.t.6",
+          "name": "빠이주 딱대!",
+          "rank": 11,
+          "wins": 181,
+          "losses": 238,
+          "ties": 56,
+          "pct": "0.440",
+          "rotoPoints": 115
+        },
+        {
+          "key": "469.l.18247.t.2",
+          "name": "XAGIX",
+          "rank": 12,
+          "wins": 171,
+          "losses": 250,
+          "ties": 54,
+          "pct": "0.417",
+          "rotoPoints": 203.5
+        }
+      ]
+    },
+    {
+      "week": 20,
+      "teams": [
+        {
+          "key": "469.l.18247.t.4",
+          "name": "Strait of UTU",
+          "rank": 1,
+          "wins": 273,
+          "losses": 157,
+          "ties": 70,
+          "pct": "0.616",
+          "rotoPoints": 136.5
+        },
+        {
+          "key": "469.l.18247.t.7",
+          "name": "커 상 혁",
+          "rank": 2,
+          "wins": 262,
+          "losses": 170,
+          "ties": 68,
+          "pct": "0.592",
+          "rotoPoints": 246.5
+        },
+        {
+          "key": "469.l.18247.t.8",
+          "name": "저지 올 때까지 숨 참음",
+          "rank": 3,
+          "wins": 248,
+          "losses": 193,
+          "ties": 59,
+          "pct": "0.555",
+          "rotoPoints": 221
+        },
+        {
+          "key": "469.l.18247.t.10",
+          "name": "🏆 ProfeSuh",
+          "rank": 4,
+          "wins": 231,
+          "losses": 205,
+          "ties": 64,
+          "pct": "0.526",
+          "rotoPoints": 148.5
+        },
+        {
+          "key": "469.l.18247.t.3",
+          "name": "TRUCK",
+          "rank": 5,
+          "wins": 226,
+          "losses": 210,
+          "ties": 64,
+          "pct": "0.516",
+          "rotoPoints": 102.5
+        },
+        {
+          "key": "469.l.18247.t.11",
+          "name": "💥 JeongWoo's Shockers",
+          "rank": 6,
+          "wins": 215,
+          "losses": 223,
+          "ties": 62,
+          "pct": "0.492",
+          "rotoPoints": 161
+        },
+        {
+          "key": "469.l.18247.t.12",
+          "name": "💥 JongHun's Busters",
+          "rank": 7,
+          "wins": 217,
+          "losses": 226,
+          "ties": 57,
+          "pct": "0.491",
+          "rotoPoints": 156
+        },
+        {
+          "key": "469.l.18247.t.9",
+          "name": "JJ yoogwanholt",
+          "rank": 8,
+          "wins": 202,
+          "losses": 237,
+          "ties": 61,
+          "pct": "0.465",
+          "rotoPoints": 132
+        },
+        {
+          "key": "469.l.18247.t.1",
+          "name": "2026 MVP Bobby Witt",
+          "rank": 9,
+          "wins": 207,
+          "losses": 246,
+          "ties": 47,
+          "pct": "0.461",
+          "rotoPoints": 195.5
+        },
+        {
+          "key": "469.l.18247.t.5",
+          "name": "✌️ Yeonwoo's Double Play",
+          "rank": 10,
+          "wins": 192,
+          "losses": 248,
+          "ties": 60,
+          "pct": "0.444",
+          "rotoPoints": 115.5
+        },
+        {
+          "key": "469.l.18247.t.6",
+          "name": "빠이주 딱대!",
+          "rank": 11,
+          "wins": 184,
+          "losses": 255,
+          "ties": 61,
+          "pct": "0.429",
+          "rotoPoints": 172
+        },
+        {
+          "key": "469.l.18247.t.2",
+          "name": "XAGIX",
+          "rank": 12,
+          "wins": 179,
+          "losses": 266,
+          "ties": 55,
+          "pct": "0.413",
+          "rotoPoints": 163
+        }
+      ]
+    },
+    {
+      "week": 21,
+      "teams": [
+        {
+          "key": "469.l.18247.t.4",
+          "name": "Strait of UTU",
+          "rank": 1,
+          "wins": 281,
+          "losses": 170,
+          "ties": 74,
+          "pct": "0.606",
+          "rotoPoints": 161.5
+        },
+        {
+          "key": "469.l.18247.t.7",
+          "name": "커 상 혁",
+          "rank": 2,
+          "wins": 273,
+          "losses": 178,
+          "ties": 74,
+          "pct": "0.590",
+          "rotoPoints": 151.5
+        },
+        {
+          "key": "469.l.18247.t.8",
+          "name": "저지 올 때까지 숨 참음",
+          "rank": 3,
+          "wins": 263,
+          "losses": 198,
+          "ties": 64,
+          "pct": "0.562",
+          "rotoPoints": 210.5
+        },
+        {
+          "key": "469.l.18247.t.10",
+          "name": "🏆 ProfeSuh",
+          "rank": 4,
+          "wins": 241,
+          "losses": 217,
+          "ties": 67,
+          "pct": "0.523",
+          "rotoPoints": 141
+        },
+        {
+          "key": "469.l.18247.t.3",
+          "name": "TRUCK",
+          "rank": 5,
+          "wins": 231,
+          "losses": 225,
+          "ties": 69,
+          "pct": "0.506",
+          "rotoPoints": 126
+        },
+        {
+          "key": "469.l.18247.t.11",
+          "name": "💥 JeongWoo's Shockers",
+          "rank": 6,
+          "wins": 223,
+          "losses": 234,
+          "ties": 68,
+          "pct": "0.490",
+          "rotoPoints": 148
+        },
+        {
+          "key": "469.l.18247.t.12",
+          "name": "💥 JongHun's Busters",
+          "rank": 7,
+          "wins": 222,
+          "losses": 244,
+          "ties": 59,
+          "pct": "0.479",
+          "rotoPoints": 203
+        },
+        {
+          "key": "469.l.18247.t.1",
+          "name": "2026 MVP Bobby Witt",
+          "rank": 8,
+          "wins": 225,
+          "losses": 251,
+          "ties": 49,
+          "pct": "0.475",
+          "rotoPoints": 173.5
+        },
+        {
+          "key": "469.l.18247.t.9",
+          "name": "JJ yoogwanholt",
+          "rank": 9,
+          "wins": 211,
+          "losses": 251,
+          "ties": 63,
+          "pct": "0.462",
+          "rotoPoints": 147.5
+        },
+        {
+          "key": "469.l.18247.t.5",
+          "name": "✌️ Yeonwoo's Double Play",
+          "rank": 10,
+          "wins": 206,
+          "losses": 257,
+          "ties": 62,
+          "pct": "0.451",
+          "rotoPoints": 177.5
+        },
+        {
+          "key": "469.l.18247.t.6",
+          "name": "빠이주 딱대!",
+          "rank": 11,
+          "wins": 197,
+          "losses": 263,
+          "ties": 65,
+          "pct": "0.437",
+          "rotoPoints": 175.5
+        },
+        {
+          "key": "469.l.18247.t.2",
+          "name": "XAGIX",
+          "rank": 12,
+          "wins": 191,
+          "losses": 276,
+          "ties": 58,
+          "pct": "0.419",
+          "rotoPoints": 134.5
+        }
+      ]
+    },
+    {
+      "week": 22,
+      "teams": [
+        {
+          "key": "469.l.18247.t.4",
+          "name": "Strait of UTU",
+          "rank": 1,
+          "wins": 296,
+          "losses": 178,
+          "ties": 76,
+          "pct": "0.607",
+          "rotoPoints": 182.5
+        },
+        {
+          "key": "469.l.18247.t.7",
+          "name": "커 상 혁",
+          "rank": 2,
+          "wins": 284,
+          "losses": 189,
+          "ties": 77,
+          "pct": "0.586",
+          "rotoPoints": 160
+        },
+        {
+          "key": "469.l.18247.t.8",
+          "name": "저지 올 때까지 숨 참음",
+          "rank": 3,
+          "wins": 274,
+          "losses": 209,
+          "ties": 67,
+          "pct": "0.559",
+          "rotoPoints": 173.5
+        },
+        {
+          "key": "469.l.18247.t.10",
+          "name": "🏆 ProfeSuh",
+          "rank": 4,
+          "wins": 255,
+          "losses": 225,
+          "ties": 70,
+          "pct": "0.527",
+          "rotoPoints": 157
+        },
+        {
+          "key": "469.l.18247.t.3",
+          "name": "TRUCK",
+          "rank": 5,
+          "wins": 239,
+          "losses": 240,
+          "ties": 71,
+          "pct": "0.499",
+          "rotoPoints": 149.5
+        },
+        {
+          "key": "469.l.18247.t.11",
+          "name": "💥 JeongWoo's Shockers",
+          "rank": 6,
+          "wins": 238,
+          "losses": 239,
+          "ties": 73,
+          "pct": "0.499",
+          "rotoPoints": 172
+        },
+        {
+          "key": "469.l.18247.t.1",
+          "name": "2026 MVP Bobby Witt",
+          "rank": 7,
+          "wins": 233,
+          "losses": 265,
+          "ties": 52,
+          "pct": "0.471",
+          "rotoPoints": 119.5
+        },
+        {
+          "key": "469.l.18247.t.12",
+          "name": "💥 JongHun's Busters",
+          "rank": 8,
+          "wins": 227,
+          "losses": 261,
+          "ties": 62,
+          "pct": "0.469",
+          "rotoPoints": 142
+        },
+        {
+          "key": "469.l.18247.t.5",
+          "name": "✌️ Yeonwoo's Double Play",
+          "rank": 9,
+          "wins": 223,
+          "losses": 262,
+          "ties": 65,
+          "pct": "0.465",
+          "rotoPoints": 170
+        },
+        {
+          "key": "469.l.18247.t.9",
+          "name": "JJ yoogwanholt",
+          "rank": 10,
+          "wins": 216,
+          "losses": 266,
+          "ties": 68,
+          "pct": "0.455",
+          "rotoPoints": 125.5
+        },
+        {
+          "key": "469.l.18247.t.2",
+          "name": "XAGIX",
+          "rank": 11,
+          "wins": 208,
+          "losses": 281,
+          "ties": 61,
+          "pct": "0.434",
+          "rotoPoints": 225.5
+        },
+        {
+          "key": "469.l.18247.t.6",
+          "name": "빠이주 딱대!",
+          "rank": 12,
+          "wins": 202,
+          "losses": 280,
+          "ties": 68,
+          "pct": "0.429",
+          "rotoPoints": 173
+        }
+      ]
+    },
+    {
+      "week": 23,
+      "teams": [
+        {
+          "key": "469.l.18247.t.4",
+          "name": "Strait of UTU",
+          "rank": 1,
+          "wins": 313,
+          "losses": 183,
+          "ties": 79,
+          "pct": "0.613",
+          "rotoPoints": 140.5
+        },
+        {
+          "key": "469.l.18247.t.7",
+          "name": "커 상 혁",
+          "rank": 2,
+          "wins": 289,
+          "losses": 206,
+          "ties": 80,
+          "pct": "0.572",
+          "rotoPoints": 115.5
+        },
+        {
+          "key": "469.l.18247.t.8",
+          "name": "저지 올 때까지 숨 참음",
+          "rank": 3,
+          "wins": 288,
+          "losses": 217,
+          "ties": 70,
+          "pct": "0.562",
+          "rotoPoints": 210
+        },
+        {
+          "key": "469.l.18247.t.10",
+          "name": "🏆 ProfeSuh",
+          "rank": 4,
+          "wins": 261,
+          "losses": 241,
+          "ties": 73,
+          "pct": "0.517",
+          "rotoPoints": 123
+        },
+        {
+          "key": "469.l.18247.t.11",
+          "name": "💥 JeongWoo's Shockers",
+          "rank": 5,
+          "wins": 246,
+          "losses": 253,
+          "ties": 76,
+          "pct": "0.494",
+          "rotoPoints": 134
+        },
+        {
+          "key": "469.l.18247.t.3",
+          "name": "TRUCK",
+          "rank": 6,
+          "wins": 243,
+          "losses": 256,
+          "ties": 76,
+          "pct": "0.489",
+          "rotoPoints": 199.5
+        },
+        {
+          "key": "469.l.18247.t.12",
+          "name": "💥 JongHun's Busters",
+          "rank": 7,
+          "wins": 243,
+          "losses": 267,
+          "ties": 65,
+          "pct": "0.479",
+          "rotoPoints": 177.5
+        },
+        {
+          "key": "469.l.18247.t.5",
+          "name": "✌️ Yeonwoo's Double Play",
+          "rank": 8,
+          "wins": 237,
+          "losses": 270,
+          "ties": 68,
+          "pct": "0.471",
+          "rotoPoints": 165.5
+        },
+        {
+          "key": "469.l.18247.t.1",
+          "name": "2026 MVP Bobby Witt",
+          "rank": 9,
+          "wins": 243,
+          "losses": 278,
+          "ties": 54,
+          "pct": "0.470",
+          "rotoPoints": 127
+        },
+        {
+          "key": "469.l.18247.t.9",
+          "name": "JJ yoogwanholt",
+          "rank": 10,
+          "wins": 224,
+          "losses": 280,
+          "ties": 71,
+          "pct": "0.451",
+          "rotoPoints": 181.5
+        },
+        {
+          "key": "469.l.18247.t.2",
+          "name": "XAGIX",
+          "rank": 11,
+          "wins": 224,
+          "losses": 285,
+          "ties": 66,
+          "pct": "0.447",
+          "rotoPoints": 233.5
+        },
+        {
+          "key": "469.l.18247.t.6",
+          "name": "빠이주 딱대!",
+          "rank": 12,
+          "wins": 215,
+          "losses": 290,
+          "ties": 70,
+          "pct": "0.435",
+          "rotoPoints": 142.5
+        }
+      ]
+    },
+    {
+      "week": 24,
+      "teams": [
+        {
+          "key": "469.l.18247.t.4",
+          "name": "Strait of UTU",
+          "rank": 1,
+          "wins": 327,
+          "losses": 191,
+          "ties": 82,
+          "pct": "0.613",
+          "rotoPoints": 170.5
+        },
+        {
+          "key": "469.l.18247.t.7",
+          "name": "커 상 혁",
+          "rank": 2,
+          "wins": 301,
+          "losses": 216,
+          "ties": 83,
+          "pct": "0.571",
+          "rotoPoints": 174.5
+        },
+        {
+          "key": "469.l.18247.t.8",
+          "name": "저지 올 때까지 숨 참음",
+          "rank": 3,
+          "wins": 292,
+          "losses": 235,
+          "ties": 73,
+          "pct": "0.547",
+          "rotoPoints": 120
+        },
+        {
+          "key": "469.l.18247.t.10",
+          "name": "🏆 ProfeSuh",
+          "rank": 4,
+          "wins": 276,
+          "losses": 249,
           "ties": 75,
-          "pct": "0.410",
-          "rotoPoints": 162.5
+          "pct": "0.522",
+          "rotoPoints": 171.5
+        },
+        {
+          "key": "469.l.18247.t.3",
+          "name": "TRUCK",
+          "rank": 5,
+          "wins": 261,
+          "losses": 260,
+          "ties": 79,
+          "pct": "0.501",
+          "rotoPoints": 222
+        },
+        {
+          "key": "469.l.18247.t.11",
+          "name": "💥 JeongWoo's Shockers",
+          "rank": 6,
+          "wins": 254,
+          "losses": 268,
+          "ties": 78,
+          "pct": "0.488",
+          "rotoPoints": 140.5
+        },
+        {
+          "key": "469.l.18247.t.1",
+          "name": "2026 MVP Bobby Witt",
+          "rank": 7,
+          "wins": 263,
+          "losses": 282,
+          "ties": 55,
+          "pct": "0.484",
+          "rotoPoints": 177.5
+        },
+        {
+          "key": "469.l.18247.t.12",
+          "name": "💥 JongHun's Busters",
+          "rank": 8,
+          "wins": 253,
+          "losses": 279,
+          "ties": 68,
+          "pct": "0.478",
+          "rotoPoints": 175.5
+        },
+        {
+          "key": "469.l.18247.t.5",
+          "name": "✌️ Yeonwoo's Double Play",
+          "rank": 9,
+          "wins": 245,
+          "losses": 284,
+          "ties": 71,
+          "pct": "0.468",
+          "rotoPoints": 147.5
+        },
+        {
+          "key": "469.l.18247.t.2",
+          "name": "XAGIX",
+          "rank": 10,
+          "wins": 234,
+          "losses": 296,
+          "ties": 70,
+          "pct": "0.448",
+          "rotoPoints": 169
+        },
+        {
+          "key": "469.l.18247.t.9",
+          "name": "JJ yoogwanholt",
+          "rank": 11,
+          "wins": 228,
+          "losses": 300,
+          "ties": 72,
+          "pct": "0.440",
+          "rotoPoints": 115
+        },
+        {
+          "key": "469.l.18247.t.6",
+          "name": "빠이주 딱대!",
+          "rank": 12,
+          "wins": 226,
+          "losses": 300,
+          "ties": 74,
+          "pct": "0.438",
+          "rotoPoints": 166.5
         }
       ]
     },
@@ -2261,7 +3011,7 @@
           "losses": 201,
           "ties": 89,
           "pct": "0.607",
-          "rotoPoints": 166
+          "rotoPoints": 161
         },
         {
           "key": "469.l.18247.t.7",
@@ -2278,10 +3028,10 @@
           "name": "저지 올 때까지 숨 참음",
           "rank": 3,
           "wins": 300,
-          "losses": 242,
-          "ties": 83,
+          "losses": 243,
+          "ties": 82,
           "pct": "0.546",
-          "rotoPoints": 188.5
+          "rotoPoints": 184
         },
         {
           "key": "469.l.18247.t.10",
@@ -2291,7 +3041,7 @@
           "losses": 261,
           "ties": 81,
           "pct": "0.518",
-          "rotoPoints": 142
+          "rotoPoints": 141.5
         },
         {
           "key": "469.l.18247.t.3",
@@ -2301,77 +3051,77 @@
           "losses": 268,
           "ties": 86,
           "pct": "0.502",
-          "rotoPoints": 164
+          "rotoPoints": 161.5
         },
         {
           "key": "469.l.18247.t.1",
           "name": "2026 MVP Bobby Witt",
           "rank": 6,
           "wins": 275,
-          "losses": 287,
-          "ties": 63,
-          "pct": "0.490",
-          "rotoPoints": 168.5
+          "losses": 289,
+          "ties": 61,
+          "pct": "0.489",
+          "rotoPoints": 165.5
         },
         {
           "key": "469.l.18247.t.11",
           "name": "💥 JeongWoo's Shockers",
           "rank": 7,
-          "wins": 260,
-          "losses": 279,
-          "ties": 86,
-          "pct": "0.485",
-          "rotoPoints": 157.5
+          "wins": 262,
+          "losses": 278,
+          "ties": 85,
+          "pct": "0.487",
+          "rotoPoints": 164.5
         },
         {
           "key": "469.l.18247.t.12",
           "name": "💥 JongHun's Busters",
           "rank": 8,
-          "wins": 264,
-          "losses": 285,
-          "ties": 76,
-          "pct": "0.483",
-          "rotoPoints": 186.5
+          "wins": 263,
+          "losses": 287,
+          "ties": 75,
+          "pct": "0.481",
+          "rotoPoints": 183.5
         },
         {
           "key": "469.l.18247.t.5",
           "name": "✌️ Yeonwoo's Double Play",
           "rank": 9,
-          "wins": 252,
+          "wins": 253,
           "losses": 292,
-          "ties": 81,
-          "pct": "0.468",
-          "rotoPoints": 187
+          "ties": 80,
+          "pct": "0.469",
+          "rotoPoints": 188
         },
         {
           "key": "469.l.18247.t.6",
           "name": "빠이주 딱대!",
           "rank": 10,
-          "wins": 242,
+          "wins": 241,
           "losses": 304,
-          "ties": 79,
+          "ties": 80,
           "pct": "0.450",
-          "rotoPoints": 168
+          "rotoPoints": 167
         },
         {
           "key": "469.l.18247.t.2",
           "name": "XAGIX",
           "rank": 11,
-          "wins": 239,
+          "wins": 241,
           "losses": 308,
-          "ties": 78,
-          "pct": "0.445",
-          "rotoPoints": 126
+          "ties": 76,
+          "pct": "0.446",
+          "rotoPoints": 135
         },
         {
           "key": "469.l.18247.t.9",
           "name": "JJ yoogwanholt",
           "rank": 12,
           "wins": 232,
-          "losses": 316,
-          "ties": 77,
-          "pct": "0.433",
-          "rotoPoints": 133
+          "losses": 315,
+          "ties": 78,
+          "pct": "0.434",
+          "rotoPoints": 135.5
         }
       ]
     }
