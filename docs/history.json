@@ -3007,121 +3007,121 @@
           "key": "469.l.18247.t.4",
           "name": "Strait of UTU",
           "rank": 1,
-          "wins": 335,
-          "losses": 201,
-          "ties": 89,
-          "pct": "0.607",
-          "rotoPoints": 161
+          "wins": 340,
+          "losses": 200,
+          "ties": 85,
+          "pct": "0.612",
+          "rotoPoints": 193
         },
         {
           "key": "469.l.18247.t.7",
           "name": "커 상 혁",
           "rank": 2,
-          "wins": 313,
-          "losses": 223,
-          "ties": 89,
-          "pct": "0.572",
-          "rotoPoints": 163
+          "wins": 309,
+          "losses": 229,
+          "ties": 87,
+          "pct": "0.564",
+          "rotoPoints": 141.5
         },
         {
           "key": "469.l.18247.t.8",
           "name": "저지 올 때까지 숨 참음",
           "rank": 3,
-          "wins": 300,
-          "losses": 243,
-          "ties": 82,
+          "wins": 303,
+          "losses": 245,
+          "ties": 77,
           "pct": "0.546",
-          "rotoPoints": 184
+          "rotoPoints": 181
         },
         {
           "key": "469.l.18247.t.10",
           "name": "🏆 ProfeSuh",
           "rank": 4,
-          "wins": 283,
-          "losses": 261,
-          "ties": 81,
-          "pct": "0.518",
-          "rotoPoints": 141.5
+          "wins": 289,
+          "losses": 257,
+          "ties": 79,
+          "pct": "0.526",
+          "rotoPoints": 168.5
         },
         {
           "key": "469.l.18247.t.3",
           "name": "TRUCK",
           "rank": 5,
-          "wins": 271,
-          "losses": 268,
-          "ties": 86,
-          "pct": "0.502",
-          "rotoPoints": 161.5
-        },
-        {
-          "key": "469.l.18247.t.1",
-          "name": "2026 MVP Bobby Witt",
-          "rank": 6,
-          "wins": 275,
-          "losses": 289,
-          "ties": 61,
-          "pct": "0.489",
-          "rotoPoints": 165.5
+          "wins": 270,
+          "losses": 273,
+          "ties": 82,
+          "pct": "0.498",
+          "rotoPoints": 156
         },
         {
           "key": "469.l.18247.t.11",
           "name": "💥 JeongWoo's Shockers",
-          "rank": 7,
-          "wins": 262,
-          "losses": 278,
-          "ties": 85,
-          "pct": "0.487",
-          "rotoPoints": 164.5
+          "rank": 6,
+          "wins": 264,
+          "losses": 282,
+          "ties": 79,
+          "pct": "0.486",
+          "rotoPoints": 155
         },
         {
           "key": "469.l.18247.t.12",
           "name": "💥 JongHun's Busters",
+          "rank": 7,
+          "wins": 267,
+          "losses": 289,
+          "ties": 69,
+          "pct": "0.482",
+          "rotoPoints": 191.5
+        },
+        {
+          "key": "469.l.18247.t.1",
+          "name": "2026 MVP Bobby Witt",
           "rank": 8,
-          "wins": 263,
-          "losses": 287,
-          "ties": 75,
-          "pct": "0.481",
-          "rotoPoints": 183.5
+          "wins": 271,
+          "losses": 296,
+          "ties": 58,
+          "pct": "0.480",
+          "rotoPoints": 133
         },
         {
           "key": "469.l.18247.t.5",
           "name": "✌️ Yeonwoo's Double Play",
           "rank": 9,
-          "wins": 253,
-          "losses": 292,
-          "ties": 80,
-          "pct": "0.469",
-          "rotoPoints": 188
-        },
-        {
-          "key": "469.l.18247.t.6",
-          "name": "빠이주 딱대!",
-          "rank": 10,
-          "wins": 241,
-          "losses": 304,
-          "ties": 80,
-          "pct": "0.450",
-          "rotoPoints": 167
+          "wins": 255,
+          "losses": 295,
+          "ties": 75,
+          "pct": "0.468",
+          "rotoPoints": 182.5
         },
         {
           "key": "469.l.18247.t.2",
           "name": "XAGIX",
-          "rank": 11,
-          "wins": 241,
-          "losses": 308,
-          "ties": 76,
-          "pct": "0.446",
-          "rotoPoints": 135
+          "rank": 10,
+          "wins": 248,
+          "losses": 304,
+          "ties": 73,
+          "pct": "0.455",
+          "rotoPoints": 188.5
         },
         {
           "key": "469.l.18247.t.9",
           "name": "JJ yoogwanholt",
+          "rank": 11,
+          "wins": 245,
+          "losses": 306,
+          "ties": 74,
+          "pct": "0.451",
+          "rotoPoints": 162
+        },
+        {
+          "key": "469.l.18247.t.6",
+          "name": "빠이주 딱대!",
           "rank": 12,
           "wins": 232,
-          "losses": 315,
-          "ties": 78,
-          "pct": "0.434",
-          "rotoPoints": 135.5
+          "losses": 317,
+          "ties": 76,
+          "pct": "0.432",
+          "rotoPoints": 97.5
         }
       ]
     }
